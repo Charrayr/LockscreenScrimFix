@@ -1,6 +1,8 @@
-# LockscreenScrimFix
+# LockscreenScrimFix（去除类原生安卓 16 / 17 锁屏壁纸压暗遮罩）
 
-### 去除类原生安卓 16 / 17 锁屏壁纸压暗 · Remove the lockscreen wallpaper dim on near-stock Android 16 / 17
+### 去除类原生安卓 16 / 17 锁屏壁纸压暗遮罩 · Remove the lockscreen wallpaper dim on near-stock Android 16 / 17
+
+> 关键词：锁屏壁纸压暗遮罩、去除锁屏压暗、安卓 16 / 17、类原生 AOSP、LSPosed 模块、SystemUI hook、锁屏美化
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 [![Platform: Android](https://img.shields.io/badge/Platform-Android%2016%2F17-3DDC84.svg)](https://www.android.com/)
