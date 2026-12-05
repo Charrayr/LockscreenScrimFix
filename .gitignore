@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+*/build/
+local.properties
+gradle-app.setting
+.gradletasknamecache
+
+# IDE / Editor
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+
+# Android / signing
+*.jks
+*.keystore
+keystore.properties
+debug.keystore
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
