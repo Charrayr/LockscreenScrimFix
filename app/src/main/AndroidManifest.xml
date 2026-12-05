@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+  <application
+      android:allowBackup="false"
+      android:label="LockscreenScrimFix"
+      android:supportsRtl="true">
+
+    <meta-data android:name="xposedmodule" android:value="true" />
+    <meta-data android:name="xposedminversion" android:value="93" />
+    <meta-data android:name="xposeddescription"
+        android:value="Removes the lockscreen wallpaper dim (ScrimController behind scrim) on bright lockscreen, including the dim that reappears during the unlock swipe. Verified against Android 15 and Android 16 SystemUI. AOD/DOZE and scrim tint are untouched." />
+    <meta-data android:name="xposedscope" android:value="com.android.systemui" />
+
+  </application>
+</manifest>
